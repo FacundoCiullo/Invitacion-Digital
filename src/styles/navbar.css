@@ -1,0 +1,167 @@
+/* NAVBAR --------------------------------------------------- */
+header {
+  width: 100%;
+  background: var(--bg-t);  /* gris 50% */
+  backdrop-filter: blur(0px);  
+  position: fixed;    /* 🔥 SIEMPRE arriba */
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  transition: background 0.35s ease;
+}
+
+/* cuando scrolleás */
+header.scrolled {
+  background: var(--bg-t); /* gris 100% */
+}
+
+.navbar-container {
+
+  width: min(1500px, 90%);
+  padding: 5px 0;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #000000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 1.1rem;
+  font-weight: 400;
+  opacity: 0.85;
+  transition: 0.2s;
+  color: #000000;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}
+
+/* ÍCONO HAMBURGUESA */
+.menu-toggle {
+  font-size: 1.8rem;
+  display: none;
+  cursor: pointer;
+  color: #f8f8f8;
+  user-select: none;
+  transition: 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+}
+
+
+
+/* --------------------- SUBRAYADO ANIMADO GLOBAL --------------------- */
+
+.nav-links a,
+.mobile-menu a {
+  position: relative;
+  text-decoration: none;
+}
+
+/* Línea inicial: invisible */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.mobile-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0rem;
+  bottom: 3px;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+/* Hover / touch */
+.nav-links a:hover::after,
+.mobile-menu a:hover::after {
+  width: 100%;
+}
+
+/* ---------------- MENU MOBILE DEBAJO DEL NAVBAR (OVERLAY) ---------------- */
+
+.mobile-menu {
+  position: fixed;              /* 🔥 SOBRE TODO */
+  top: 53px;                    /* pega justo debajo del header */
+  left: 0px;
+  width: 100%;
+  background: var(--bg-t);  /* gris 50% */
+  backdrop-filter: blur(0px);  
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.01s ease, opacity 0.01s ease;
+  z-index: 990;                /* debajo del navbar (999), encima de todo lo demás */
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  padding: 8px 20px 1rem;
+  pointer-events: none;        /* evita clics cuando está cerrado */
+}
+
+.mobile-menu.open {
+  max-height: 400px;            /* muestra el menú */
+  opacity: 1;
+  pointer-events: auto;         /* vuelve a aceptar clics */
+}
+
+.mobile-menu a {
+  color: #fff;
+  font-size: 1rem;
+  padding: 10px 0;
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.mobile-menu a:hover {
+  opacity: 1;
+}
+
+/* ---------------- LOCATION / MapSection---------------- */
+
+.map-wrap {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.map-wrap iframe {
+  width: 100%;
+  height: 360px;
+  border: 0;
+}

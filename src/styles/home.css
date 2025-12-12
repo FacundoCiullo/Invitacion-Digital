@@ -1,0 +1,236 @@
+  /* CONTENEDOR BASE */
+  .home-container {
+    max-width: 480px;
+    margin: 0 auto;
+    font-family: "Cormorant Garamond", serif;
+    color: #333;
+    text-align: center;
+    padding-bottom: 35px;
+  }
+
+  /* ============================
+    HERO / PORTADA
+  ============================ */
+
+  .hero-image {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 0 0 20px 20px;
+  }
+
+  @media (max-width: 476px) {
+  .hero-image {
+    border-radius: 0;
+  }
+}
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.68);
+  }
+
+  /* Texto sobre la imagen */
+  .hero-content {
+    position: absolute;
+    bottom: 45px;
+    width: 100%;
+    text-align: center;
+    color: white;
+  }
+
+  .hero-names {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 1px;
+  }
+
+  .hero-sub {
+    font-size: 16px;
+    opacity: 0.9;
+    letter-spacing: 1px;
+    margin-top: -4px;
+  }
+
+  .arrow-down {
+    display: block;
+    margin-top: 14px;
+    font-size: 18px;
+    opacity: 0.9;
+  }
+
+  /* ============================
+    AUDIO
+  ============================ */
+
+  .audio-wrapper {
+    margin: 22px 0;
+  }
+
+  .audio-player {
+    width: 85%;
+    border-radius: 30px;
+    background: #ffffffee;
+  }
+
+  /* ============================
+    INVITACIÓN
+  ============================ */
+
+  .invite-title {
+    font-size: 26px;
+    margin-top: 5px;
+    font-weight: 600;
+  }
+
+  .invite-text {
+    font-size: 15px;
+    opacity: 0.8;
+    padding: 0 20px;
+    margin-top: 8px;
+  }
+
+  /* ============================
+    COUNTDOWN
+  ============================ */
+
+  .countdown-section {
+    margin: 30px 0 15px;
+  }
+
+  /* Tus cápsulas deberían venir del componente Countdown,
+    pero esto asegura que luzcan redondeadas */
+  .countdown-section .countdown-item {
+    background: #e7d5cf;
+    padding: 14px 10px;
+    border-radius: 18px;
+    width: 70px;
+    display: inline-block;
+    margin: 0 5px;
+  }
+
+  .countdown-section .count-number {
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .countdown-section .count-label {
+    font-size: 12px;
+    margin-top: 3px;
+  }
+
+  /* ============================
+    BOTONES
+  ============================ */
+
+  .actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 18px 0;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.25s ease;
+  }
+
+  .btn.primary {
+    background: #8b4f48;
+    color: white;
+  }
+
+  .btn.primary:hover {
+    background: #6d3d37;
+  }
+
+  .btn.ghost {
+    border: 1px solid #8b4f48;
+    color: #8b4f48;
+  }
+
+  .btn.ghost:hover {
+    background: #8b4f48;
+    color: white;
+  }
+
+  /* ============================
+    NOTA FINAL
+  ============================ */
+
+  .note {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.7;
+  }
+
+
+
+
+
+  /* ============================
+    Audio-widget
+  ============================ */
+
+
+.audio-widget {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; /* ahora está a la izquierda */
+  margin: 0px 0;
+}
+
+/* Botón */
+.audio-toggle {
+  background: #d7dfe700;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #fefefe;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.audio-toggle:hover {
+  background: #d7dfe700;
+  transform: scale(1.06);
+}
+
+/* PANEL — slide cerrado (ahora horizontal) */
+.audio-panel {
+  position: absolute;
+  left: 36px;
+  top: 0;
+  width: 0;
+  max-width: 210px;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(-15px); /* efecto desde la izquierda */
+  pointer-events: none;
+  transition: all 0.35s ease;
+}
+
+/* ABIERTO → slide left → right */
+.audio-widget.open .audio-panel {
+  width: 250px;          /* se abre horizontalmente */
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.audio-panel audio {
+  width: 100%;
+  height: 36px;
+}
