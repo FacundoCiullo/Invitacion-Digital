@@ -1,4 +1,4 @@
-import "../styles/app.css";
+import "./styles/footer.css";
 import { FaInstagram } from "react-icons/fa";
 import { FaWhatsapp } from "react-icons/fa";
 import { MdMailOutline } from "react-icons/md";

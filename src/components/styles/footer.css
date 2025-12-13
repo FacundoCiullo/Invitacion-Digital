@@ -1,0 +1,36 @@
+/* =========================================================
+  ⭐ 7) Footer
+========================================================= */
+
+footer {
+    padding: 1rem;
+    color: var(--romantic-bg);
+    background: var(--romantic-muted);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+
+
+.social-links {
+  font-size: 34px;
+  display: flex;
+  padding-bottom: 1rem;
+  gap: 1rem;
+}
+
+.social-links a{
+    color: var(--romantic-bg);
+}
+
+.social-links a:hover {
+  color: var(--romantic-medium);
+}

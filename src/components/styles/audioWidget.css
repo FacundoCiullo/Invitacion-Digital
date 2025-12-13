@@ -1,0 +1,61 @@
+
+  /* ============================
+    Audio-widget
+  ============================ */
+
+
+.audio-widget {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; /* ahora está a la izquierda */
+  margin: 0px 0;
+}
+
+/* Botón */
+.audio-toggle {
+  background: #d7dfe700;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #fefefe;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.audio-toggle:hover {
+  background: #d7dfe700;
+  transform: scale(1.06);
+}
+
+/* PANEL — slide cerrado (ahora horizontal) */
+.audio-panel {
+  position: absolute;
+  left: 36px;
+  top: 0;
+  width: 0;
+  max-width: 250px;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(-15px); /* efecto desde la izquierda */
+  pointer-events: none;
+  transition: all 0.35s ease;
+}
+
+/* ABIERTO → slide left → right */
+.audio-widget.open .audio-panel {
+  width: 250px;          /* se abre horizontalmente */
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.audio-panel audio {
+  width: 100%;
+  height: 36px;
+}

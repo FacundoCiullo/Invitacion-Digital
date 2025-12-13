@@ -31,6 +31,13 @@ export default function Home() {
         Queremos que seas parte de este momento tan especial para nosotros.
       </p>
 
+      {/* Fecha */}
+      <div className="date-section">
+        <span className="date-month">Sabado</span>
+        <span className="date-day">27</span>
+        <span className="date-year">May 2026</span>
+      </div>
+      
       {/* Countdown */}
       <div className="countdown-section">
         <Countdown date={EVENT_DATE} />

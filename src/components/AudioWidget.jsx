@@ -1,4 +1,5 @@
 import React, { useState, useRef } from "react";
+import "./styles/audioWidget.css";
 import song from "../assets/audio/song.mp3";
 import { FaPlay } from "react-icons/fa6";
 import { FaRegStopCircle } from "react-icons/fa";

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "../styles/countdown.css";
+import "./styles/countdown.css";
 
 export default function Countdown({ date }) {
   const [time, setTime] = useState({

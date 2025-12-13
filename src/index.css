@@ -16,9 +16,14 @@ code {
   --bg-t: rgba(21, 21, 21, 0.250);
   --romantic-bg: #FFF6F8;
   --romantic-accent: #9b4d6a;
+  --romantic-medium: #8b4f48;
   --romantic-muted: #7b6b6b;
   --card-bg: #fff;
   --glass: rgba(255,255,255,0.6);
   --radius: 14px;
   --container-max: 1100px;
+  --nav-bg: rgba(29, 29, 29, 0.155);      /* navbar normal */
+  --nav-bg-scrolled: rgba(32, 32, 32, 0.708); /* navbar al scrollear */
+  --nav-text: #000;
+  --nav-blur: blur(2px);
 }

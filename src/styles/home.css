@@ -173,64 +173,71 @@
 
 
 
-
-  /* ============================
-    Audio-widget
-  ============================ */
-
-
-.audio-widget {
-  position: relative;
-  width: 100%;
-  display: flex;
-  justify-content: flex-start; /* ahora está a la izquierda */
-  margin: 0px 0;
+.section-card {
+  padding: 4rem 1rem ;
+  background-color: var(--card-bg);
 }
 
-/* Botón */
-.audio-toggle {
-  background: #d7dfe700;
-  border: none;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-size: 20px;
-  color: #fefefe;
-  cursor: pointer;
+
+
+/* ================== DATE SECTION ================== */
+
+.date-section {
   display: flex;
   align-items: center;
-  justify-content: center;
-  transition: background 0.2s ease, transform 0.2s ease;
+  gap: 1.2rem;
+  justify-content: space-evenly;
+  margin: 0 5rem ;
 }
 
-.audio-toggle:hover {
-  background: #d7dfe700;
-  transform: scale(1.06);
+.date-day {
+  font-size: 3.2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent, #9b4d6a);
 }
 
-/* PANEL — slide cerrado (ahora horizontal) */
-.audio-panel {
+/* ================== DATE DECORATION ================== */
+
+
+.date-month,
+.date-year {
+  position: relative;
+  display: inline-block;   /*  clave */
+  white-space: nowrap;     /*  evita salto de línea */
+
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-muted, #777);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 0;
+}
+
+/* línea superior */
+.date-month::before,
+.date-year::before {
+  content: "";
   position: absolute;
-  left: 36px;
   top: 0;
-  width: 0;
-  max-width: 210px;
-  overflow: hidden;
-  opacity: 0;
-  transform: translateX(-15px); /* efecto desde la izquierda */
-  pointer-events: none;
-  transition: all 0.35s ease;
+  left: 50%;
+  width: 70%;
+  height: 1px;
+  background: currentColor;
+  transform: translateX(-50%);
+  opacity: 0.6;
 }
 
-/* ABIERTO → slide left → right */
-.audio-widget.open .audio-panel {
-  width: 250px;          /* se abre horizontalmente */
-  opacity: 1;
-  transform: translateX(0);
-  pointer-events: auto;
-}
-
-.audio-panel audio {
-  width: 100%;
-  height: 36px;
+/* línea inferior */
+.date-month::after,
+.date-year::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 70%;
+  height: 1px;
+  background: currentColor;
+  transform: translateX(-50%);
+  opacity: 0.6;
 }

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b4b823e4.css",
+    "main.js": "/static/js/main.55aaf8fe.js",
+    "static/media/song.mp3": "/static/media/song.60e40855193094626866.mp3",
+    "static/media/novios-juntos.webp": "/static/media/novios-juntos.7cb44b99ba5a62aa280c.webp",
+    "index.html": "/index.html",
+    "main.b4b823e4.css.map": "/static/css/main.b4b823e4.css.map",
+    "main.55aaf8fe.js.map": "/static/js/main.55aaf8fe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b4b823e4.css",
+    "static/js/main.55aaf8fe.js"
+  ]
+}
